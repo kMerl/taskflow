@@ -77,16 +77,6 @@ Vanilla CSS with custom properties. No Tailwind or CSS-in-JS — keeps the bundl
 
 ---
 
-## Extension Approach
-
-- **Auth**: Add `python-jose` + `passlib` for JWT auth; scope projects/tasks per user via a `user_id` FK
-- **Real-time**: WebSocket endpoint via FastAPI's native `WebSocket` support for live board updates
-- **Drag & drop**: `@dnd-kit` (already in `package.json`) for reordering tasks between columns
-- **PostgreSQL**: Set `DATABASE_URL=postgresql://...` — SQLAlchemy handles the migration
-- **Alembic**: Add for schema versioning before production
-
----
-
 ## Project Structure
 
 ```
